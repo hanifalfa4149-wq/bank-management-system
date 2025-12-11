@@ -67,7 +67,7 @@ Sistem Manajemen Bank sederhana yang dibangun dengan bahasa C untuk memenuhi tug
    - Gunakan opsi "Muat Data" untuk memuat data yang tersimpan
 
 2. **Login Admin**
-   - Username: `ADMIN`
+   - Masterkey: `ADMIN`
    - Password: `admin123`
 
 ## 📁 Struktur Proyek
